@@ -1,3 +1,2 @@
-***
-[Arnaud Droit Lab](http://bioinformatique.ulaval.ca/home/)
-***
+**[Arnaud Droit Lab](http://bioinformatique.ulaval.ca/home/)**
+
