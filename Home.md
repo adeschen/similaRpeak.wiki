@@ -5,13 +5,13 @@ This package calculates metrics to estimate the level of similarity between two 
 
 The four metrics are:
 
-`RATIO_AREA`: The ratio between the areas. The larger value is always divided by the smaller value. NA if minimal threshold is not respected.
+* **RATIO_AREA**: The ratio between the areas. The larger value is always divided by the smaller value. NA if minimal threshold is not respected.
 
-**DIFF_POS_MAX**: The difference between the maximal peaks positions. The difference is always a positive value.
+* **DIFF_POS_MAX**: The difference between the maximal peaks positions. The difference is always a positive value.
 
-**RATIO_MAX_MAX**: The ratio between the maximal peaks values. The larger value is always divided by the smaller value. NA if minimal threshold is not respected.
+* **RATIO_MAX_MAX**: The ratio between the maximal peaks values. The larger value is always divided by the smaller value. NA if minimal threshold is not respected.
 
-**RATIO_INTERSECT**: The ratio between the intersection area and the total area. NA if minimal threshold is not respected.
+* **RATIO_INTERSECT**: The ratio between the intersection area and the total area. NA if minimal threshold is not respected.
 
 ## NOTE ##
 
