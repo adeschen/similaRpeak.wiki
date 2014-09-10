@@ -15,12 +15,7 @@ The four metrics are:
 
 ## NOTE ##
 
-To use this current development version, the use of the development version of the R6 package is mandatory. To be installed, it requires the devtools package :
-
-```
-install.packages("devtools")
-devtools::install_github('wch/R6', build_vignettes = FALSE)
-```
+To use this current development version, the use of the development version of the R6 package (>= 2.0) is mandatory.
 
 ## Authors ##
 
