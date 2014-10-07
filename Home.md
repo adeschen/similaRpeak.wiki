@@ -1,7 +1,7 @@
-similaRpeak 
+similaRpeak: metrics to estimate the level of similarity between two ChIP profiles
 =====================
 
-This package calculates metrics to estimate the level of similarity between two ChIP profiles.
+This package calculates four metrics to estimate the level of similarity between two ChIP profiles.
 
 The four metrics are:
 
