@@ -13,15 +13,17 @@ The four metrics are:
 
 * **RATIO_INTERSECT**: The ratio between the intersection area and the total area of the two profiles. `NA` if minimal area threshold is not respected for the intersection area.
 
-## NOTE ##
-
-To use this current development version, the use of the development version of the R6 package (>= 2.0) is mandatory.
+![Metrics](https://cloud.githubusercontent.com/assets/7254636/4464418/8d20186a-48d3-11e4-8fda-65fe046cafa5.gif)
 
 ## Authors ##
 
 [Astrid Louise Deschenes](http://ca.linkedin.com/in/astriddeschenes "Astrid Louise Deschenes"), Elsa Bernatchez, [Charles Joly Beauparlant](http://ca.linkedin.com/pub/charles-joly-beauparlant/89/491/3b3 "Charles Joly Beauparlant"), [Fabien Claude Lamaze](http://ca.linkedin.com/in/fabienlamaze/en "Fabien Claude Lamaze"), [Rawane Samb](http://ca.linkedin.com/in/rawanesamb "Rawane Samb"), [Pascal Belleau](http://ca.linkedin.com/in/pascalbelleau "Pascal Belleau") and [Arnaud Droit](http://ca.linkedin.com/in/drarnaud "Arnaud Droit").
 
 See [Arnaud Droit Lab](http://bioinformatique.ulaval.ca/home/ "Arnaud Droit Lab") website.
+
+## NOTE ##
+
+To use this current development version, the use of the development version of the R6 package (>= 2.0) is mandatory.
 
 ## License ##
 
@@ -32,4 +34,3 @@ For more information on Artistic 2.0 License see [http://opensource.org/licenses
 ## Bugs/Feature requests ##
 
 If you have any bugs or feature requests, [let us know](https://github.com/adeschen/similaRpeak/issues). Thanks!
-
