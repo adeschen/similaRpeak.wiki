@@ -5,7 +5,7 @@ similaRpeak
 
 The four metrics are:
 
-* **RATIO_AREA**: The ratio between the profile areas. The larger value is always divided by the smaller value. `NA` is returned if minimal area threshold is not respected for at least one of the profiles.
+* **RATIO_AREA**: The ratio between the profile areas. The first profile is always divided by the second profile. `NA` is returned if minimal area threshold is not respected for at least one of the profiles.
 
 * **DIFF_POS_MAX**: The difference between the maximal peaks positions. The difference is always a positive value. `NA` is returned if minimal peak value is not respected. A profile can have more than one position with the maximum value. In that case, the median position is used. A threshold argument can be set to consider all positions within a certain range of the maximum value. A threshold argument can also be set to ensure that the distance between two maximum values is not too wide. When this distance is not respected, it is assumed that more than one peak is present in the profile and `NA` is returned. 
 
