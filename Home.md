@@ -3,7 +3,7 @@ similaRpeak
 
 ### Metrics to estimate the level of similarity between two ChIP profiles.
 
-The four metrics are:
+The metrics are:
 
 * **RATIO_AREA**: The ratio between the profile areas. The first profile is always divided by the second profile. `NA` is returned if minimal area threshold is not respected for at least one of the profiles.
 
