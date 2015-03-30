@@ -12,9 +12,7 @@ First, the _similaRpeak_ package must be loaded.
 
 ### 2. Loading profiles data
 
-A region, chr7:61968807-61969730, shows interesting profiles for both histones.
-
-Let's load the data for this region:
+A region, chr7:61968807-61969730, shows interesting profiles for both histones. Let's load the data for this region:
 
      data(chr7Profiles)
      str(chr7Profiles)
@@ -23,8 +21,54 @@ Let's load the data for this region:
      ##   ..$ H3K27ac: num [1:924] 31 31 31 31 30 29 27 24 24 26 ...
      ##   ..$ H3K4me1: num [1:924] 319 317 310 300 284 274 259 257 258 253 ... 
 
+H3K27ac and H3K4me1 profiles have those shapes:
 
+### 3. Calculating metrics with _similaRpeak_
 
+The metrics are calculated using the `similarity` function which takes as 
+arguments the two ChIP-Seq profiles vectors and the threshold values.
+
+     metrics <- similarity(chr7Profiles$chr7.61968807.61969730$H3K27ac, 
+                            chr7Profiles$chr7.61968807.61969730$H3K4me1, 
+                            ratioAreaThreshold=5, 
+                            ratioMaxMaxThreshold=2, 
+                            ratioIntersectThreshold=5, 
+                            ratioNormalizedIntersectThreshold=2,
+                            diffPosMaxThresholdMinValue=10, 
+                            diffPosMaxThresholdMaxDiff=100, 
+                            diffPosMaxTolerance=0.01)
+
+The `similarity` function returns a list which contains the general 
+information about both ChIP-Seq profiles and a list of all calculated metrics.
+
+     metrics
+     ## $nbrPosition
+     ## [1] 924
+     ## $areaProfile1
+     ## [1] 22140
+     ## $areaProfile2
+     ## [1] 182991
+     ## $maxProfile1
+     ## [1] 77
+     ## $maxProfile2
+     ## [1] 646
+     ## $maxPositionProfile1
+     ## [1] 557
+     ## $maxPositionProfile2
+     ## [1] 657
+     ## $metrics
+     ## $metrics$RATIO_AREA
+     ## [1] 0.1209896
+     ## $metrics$DIFF_POS_MAX
+     ## [1] -49.5
+     ## $metrics$RATIO_MAX_MAX
+     ## [1] 0.119195
+     ## $metrics$RATIO_INTERSECT
+     ## [1] 0.1208916
+     ## $metrics$RATIO_NORMALIZED_INTERSECT
+     ## [1] 0.8478406
+     ## $metrics$SPEARMAN_CORRELATION
+     ## [1] 0.9689683
 
 ## References
 
