@@ -70,6 +70,15 @@ information about both ChIP-Seq profiles and a list of all calculated metrics.
      ## $metrics$SPEARMAN_CORRELATION
      ## [1] 0.9689683
 
+Each specific information can be directly accessed. Some examples:
+
+    metrics$areaProfile1
+    ## [1] 22140
+    metrics$areaProfile2
+    ## [1] 182991
+
+The **RATIO_INTERSECT** value of 0.12 and the **RATIO_MAX_MAX** value of 0.12 are quite low. Both values can be explained by the large difference in coverage between profiles. Those values could be interpreted as two profiles with low level of similarity. However, the **RATIO_NORMALIZED_INTERSECT** of 0.85 is much closer to 1. It could be a sign that the profiles, once normalized, are quite similar. This hypothesis can be validated by looking at a graph of the normalized profiles :
+
 ## References
 
 Andersson R, Gebhard C, Miguel-Escalada I, Hoof I, Bornholdt J, et al. (2014) An atlas of active enhancers across human cell types and tissues. Nature, 507(7493), 455-461.
