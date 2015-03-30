@@ -20,7 +20,9 @@ The metrics are:
 
 ##How to do it…##
 
+[Comparison of 2 profiles](https://github.com/adeschen/similaRpeak/wiki/Comparison%C2%A0of%C2%A02%C2%A0profiles)
 [Using metagene package, extract ChIP-Seq profiles used in similaRpeak package](https://github.com/CharlesJB/metagene/wiki/Extract-ChIP-Seq-profiles-using-metagene)
+
 ## Authors ##
 
 [Astrid Louise Deschenes](http://ca.linkedin.com/in/astriddeschenes "Astrid Louise Deschenes"), Elsa Bernatchez, [Charles Joly Beauparlant](http://ca.linkedin.com/pub/charles-joly-beauparlant/89/491/3b3 "Charles Joly Beauparlant"), [Fabien Claude Lamaze](http://ca.linkedin.com/in/fabienlamaze/en "Fabien Claude Lamaze"), [Rawane Samb](http://ca.linkedin.com/in/rawanesamb "Rawane Samb"), [Pascal Belleau](http://ca.linkedin.com/in/pascalbelleau "Pascal Belleau") and [Arnaud Droit](http://ca.linkedin.com/in/drarnaud "Arnaud Droit").
