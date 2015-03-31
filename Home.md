@@ -13,7 +13,10 @@ The metrics are:
 
 * **RATIO_INTERSECT**: The ratio between the intersection area and the total area of the two profiles. `NA` if minimal area threshold is not respected for the intersection area.
 
-* **RATIO_NORMALIZED_INTERSECT**: The ratio between the intersection area and the total area of two normalized profiles. The profiles are normalized by divinding them by their average value. `NA` if minimal area threshold is not respected for the intersection area.
+* **RATIO_NORMALIZED_INTERSECT**: The ratio between the intersection area and the total area of two normalized profiles. The profiles are normalized by dividing them by their average value. `NA` if minimal area threshold is not respected for the intersection area.
+
+* **SPEARMAN_CORRELATION**: The Spearman's rho statistic between profiles.
+
 
 ![Metrics](https://cloud.githubusercontent.com/assets/7254636/4464418/8d20186a-48d3-11e4-8fda-65fe046cafa5.gif)
 
