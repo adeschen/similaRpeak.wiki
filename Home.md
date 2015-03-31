@@ -25,7 +25,7 @@ The metrics are:
 
 [Demo: Comparison of 2 profiles](https://github.com/adeschen/similaRpeak/wiki/Demo:-Comparison%C2%A0of%C2%A02%C2%A0profiles)
 
-[Using metagene package, extract ChIP-Seq profiles used in similaRpeak package](https://github.com/CharlesJB/metagene/wiki/Extract-ChIP-Seq-profiles-using-metagene)
+[Use metagene package To extract ChIP-Seq profiles used as input in similaRpeak package](https://github.com/CharlesJB/metagene/wiki/Extract-ChIP-Seq-profiles-using-metagene)
 
 ## Authors ##
 
