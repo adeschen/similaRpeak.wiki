@@ -2,7 +2,7 @@
 
 ## Introduction 
 
-Highly active enhancer regions are thought to be important for the cell fate (Andersson et al. 2014, FANTOM5 consortium, Hnisz et al. 2013). Highly active enhancers regions have been selected in GM12878 cells. Similarity of ChIP-seq profiles has been tested using two histone post-transcriptional modifications linked to highly active enhancers H3K27ac (DCC accession: ENCFF000ASG) and H3K4me1 (DCC accession: ENCFF000ARY) from the Encyclopedia of DNA Elements (ENCODE) data (Dunham I et al. 2012). Accordingly with the literature, similarity between the profiles of these two histone marks has been identified.
+Highly active enhancer regions are thought to be important for cell fate (Andersson et al. 2014, FANTOM5 consortium, Hnisz et al. 2013). Highly active enhancers regions have been selected in GM12878 cells. Similarity of ChIP-seq profiles has been tested using two histone post-transcriptional modifications linked to highly active enhancers H3K27ac (DCC accession: ENCFF000ASG) and H3K4me1 (DCC accession: ENCFF000ARY) from the Encyclopedia of DNA Elements (ENCODE) data (Dunham I et al. 2012). Accordingly with the literature, similarity between the profiles of these two histone marks has been identified.
 
 ### 1. Loading _similaRpeak_ package
 
@@ -21,7 +21,7 @@ A region, chr7:61968807-61969730, shows interesting profiles for both histones. 
      ##   ..$ H3K27ac: num [1:924] 31 31 31 31 30 29 27 24 24 26 ...
      ##   ..$ H3K4me1: num [1:924] 319 317 310 300 284 274 259 257 258 253 ... 
 
-H3K27ac and H3K4me1 profiles have those shapes:
+H3K27ac and H3K4me1 have the following profiles:
 
 ### 3. Calculating metrics with _similaRpeak_
 
@@ -70,7 +70,7 @@ information about both ChIP-Seq profiles and a list of all calculated metrics.
      ## $metrics$SPEARMAN_CORRELATION
      ## [1] 0.9689683
 
-Each specific information can be directly accessed. Some examples:
+Each specific value can be directly accessed. Some examples:
 
     metrics$areaProfile1
     ## [1] 22140
